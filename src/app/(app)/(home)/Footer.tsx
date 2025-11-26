@@ -9,8 +9,8 @@ const spaceGrotesk = Space_Grotesk({
 
 const Footer = () => {
   return (
-    <footer className="w-screen bg-black text-white absolute bottom-0 pt-6 pb-12">
-      <div className="mx-auto w-[90vw] flex flex-col lg:flex-row justify-between">
+    <footer className="w-screen bg-black text-white pt-6 pb-12">
+      <div className="mx-auto w-[90vw] flex flex-wrap flex-col lg:flex-row justify-between">
         <div className="flex flex-col gap-4 w-[40%]">
           <Link
             href="/"
@@ -23,7 +23,7 @@ const Footer = () => {
           </span>
         </div>
 
-        <div className="flex justify-between w-[50%] mr-12">
+        {/* <div className="flex justify-between w-[100%] md:w-[50%] mr-12">
           <div className="flex flex-col gap-4 text-xl">
             <h2 className="font-bold">Links</h2>
             <div className="flex flex-col gap-2 text-lg">
@@ -51,7 +51,7 @@ const Footer = () => {
               <Link href="/">License Agreement</Link>
             </div>
           </div>
-        </div>
+        </div> */}
       </div>
     </footer>
   );
